@@ -1,0 +1,960 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Jyoti Weds Ramesh ❤️</title>
+
+<style>
+@import url('https://fonts.googleapis.com/css2?family=Great+Vibes&family=Playfair+Display:wght@400;600;700&family=Poppins:wght@300;400;600&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    color: white;
+    background: #14030b;
+    overflow-x: hidden;
+}
+
+/* ================= BACKGROUND ================= */
+
+body::before {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background:
+        radial-gradient(circle at 20% 20%, rgba(255, 90, 150, .25), transparent 30%),
+        radial-gradient(circle at 80% 30%, rgba(255, 215, 120, .20), transparent 30%),
+        radial-gradient(circle at 50% 90%, rgba(170, 40, 100, .25), transparent 35%);
+    z-index: -2;
+}
+
+body::after {
+    content: "";
+    position: fixed;
+    inset: 0;
+    background: linear-gradient(
+        135deg,
+        #240616,
+        #4d0c29,
+        #18030e,
+        #5a102f
+    );
+    background-size: 400% 400%;
+    animation: gradientMove 15s ease infinite;
+    z-index: -3;
+}
+
+@keyframes gradientMove {
+    0% { background-position: 0% 50%; }
+    50% { background-position: 100% 50%; }
+    100% { background-position: 0% 50%; }
+}
+
+/* ================= PETALS ================= */
+
+.petal {
+    position: fixed;
+    top: -30px;
+    font-size: 20px;
+    animation: fall linear infinite;
+    pointer-events: none;
+    z-index: 10;
+}
+
+@keyframes fall {
+    0% {
+        transform: translateY(-50px) rotate(0deg);
+        opacity: 0;
+    }
+
+    10% {
+        opacity: 1;
+    }
+
+    100% {
+        transform: translateY(110vh) translateX(100px) rotate(360deg);
+        opacity: 0;
+    }
+}
+
+/* ================= HERO ================= */
+
+.hero {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    padding: 30px;
+    position: relative;
+}
+
+.hero-content {
+    max-width: 900px;
+    animation: fadeIn 2s ease;
+}
+
+.small-title {
+    letter-spacing: 5px;
+    font-size: 14px;
+    color: #ffd7a1;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.names {
+    font-family: 'Great Vibes', cursive;
+    font-size: clamp(65px, 12vw, 140px);
+    color: #fff;
+    text-shadow:
+        0 0 10px #ff77aa,
+        0 0 30px #ff3d8d,
+        0 0 60px rgba(255, 60, 140, .6);
+    animation: glow 3s ease-in-out infinite alternate;
+}
+
+.and {
+    font-family: 'Great Vibes', cursive;
+    color: #ffd27d;
+    font-size: 55px;
+}
+
+.date {
+    font-family: 'Playfair Display', serif;
+    font-size: 25px;
+    margin-top: 20px;
+    letter-spacing: 3px;
+    color: #ffe8c5;
+}
+
+.subtitle {
+    margin-top: 15px;
+    font-size: 15px;
+    color: #f9ccd9;
+}
+
+@keyframes glow {
+    from {
+        text-shadow:
+        0 0 10px #ff77aa,
+        0 0 20px #ff3d8d;
+    }
+    to {
+        text-shadow:
+        0 0 20px #ffd27d,
+        0 0 50px #ff3d8d,
+        0 0 80px #ff77aa;
+    }
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(40px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+/* ================= BUTTONS ================= */
+
+.buttons {
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    flex-wrap: wrap;
+    gap: 18px;
+}
+
+.btn {
+    border: 1px solid rgba(255,255,255,.4);
+    padding: 15px 28px;
+    border-radius: 50px;
+    color: white;
+    text-decoration: none;
+    cursor: pointer;
+    font-family: 'Poppins', sans-serif;
+    font-size: 14px;
+    background: rgba(255,255,255,.1);
+    backdrop-filter: blur(10px);
+    transition: .4s;
+    box-shadow: 0 8px 30px rgba(0,0,0,.2);
+}
+
+.btn:hover {
+    transform: translateY(-5px) scale(1.04);
+    background: linear-gradient(45deg, #ff4f91, #ff9cba);
+    box-shadow:
+        0 0 20px #ff4f91,
+        0 10px 40px rgba(255,70,140,.4);
+}
+
+.btn-gold:hover {
+    background: linear-gradient(45deg, #c88a27, #ffe09b);
+}
+
+/* ================= SECTION ================= */
+
+.section {
+    padding: 100px 25px;
+    text-align: center;
+}
+
+.section-title {
+    font-family: 'Great Vibes', cursive;
+    font-size: 60px;
+    color: #ffd89c;
+    margin-bottom: 15px;
+}
+
+.section-subtitle {
+    color: #f6ccd9;
+    max-width: 650px;
+    margin: auto;
+    line-height: 1.8;
+}
+
+/* ================= COUPLE ================= */
+
+.couple {
+    display: flex;
+    justify-content: center;
+    align-items: stretch;
+    gap: 30px;
+    max-width: 1000px;
+    margin: 60px auto;
+    flex-wrap: wrap;
+}
+
+.person {
+    flex: 1;
+    min-width: 280px;
+    padding: 45px 30px;
+    border-radius: 30px;
+    background: rgba(255,255,255,.07);
+    border: 1px solid rgba(255,255,255,.15);
+    backdrop-filter: blur(12px);
+    transition: .5s;
+}
+
+.person:hover {
+    transform: translateY(-10px);
+    box-shadow: 0 20px 60px rgba(255,60,130,.25);
+}
+
+.person-icon {
+    width: 120px;
+    height: 120px;
+    border-radius: 50%;
+    margin: auto;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 65px;
+    background: linear-gradient(135deg, #ff7da9, #7b183f);
+    box-shadow: 0 0 35px rgba(255,90,150,.5);
+}
+
+.person h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 48px;
+    margin-top: 25px;
+}
+
+.person p {
+    color: #f6cdd8;
+    line-height: 1.8;
+    margin-top: 10px;
+}
+
+/* ================= LOVE ================= */
+
+.love {
+    font-size: 70px;
+    animation: heartbeat 1.5s infinite;
+    margin: 20px;
+}
+
+@keyframes heartbeat {
+    0%, 100% {
+        transform: scale(1);
+    }
+    50% {
+        transform: scale(1.25);
+    }
+}
+
+/* ================= COUNTDOWN ================= */
+
+.countdown {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    flex-wrap: wrap;
+    margin-top: 40px;
+}
+
+.time-box {
+    width: 110px;
+    padding: 20px 10px;
+    background: rgba(255,255,255,.08);
+    border-radius: 20px;
+    border: 1px solid rgba(255,255,255,.15);
+}
+
+.time-box span {
+    display: block;
+    font-size: 35px;
+    color: #ffd27d;
+    font-weight: 600;
+}
+
+.time-box small {
+    color: #f8ccd8;
+}
+
+/* ================= SURPRISE MODAL ================= */
+
+.modal {
+    display: none;
+    position: fixed;
+    inset: 0;
+    background: rgba(0,0,0,.78);
+    backdrop-filter: blur(10px);
+    z-index: 1000;
+    justify-content: center;
+    align-items: center;
+    padding: 20px;
+}
+
+.modal.show {
+    display: flex;
+}
+
+.modal-box {
+    max-width: 600px;
+    width: 100%;
+    text-align: center;
+    padding: 55px 30px;
+    border-radius: 35px;
+    background: linear-gradient(
+        145deg,
+        #671237,
+        #260614
+    );
+    border: 1px solid rgba(255,215,150,.4);
+    box-shadow:
+        0 0 50px rgba(255,70,140,.4),
+        inset 0 0 50px rgba(255,255,255,.03);
+    animation: popup .6s cubic-bezier(.17,.67,.35,1.4);
+}
+
+@keyframes popup {
+    from {
+        opacity: 0;
+        transform: scale(.5) rotate(-5deg);
+    }
+    to {
+        opacity: 1;
+        transform: scale(1) rotate(0);
+    }
+}
+
+.modal-emoji {
+    font-size: 80px;
+    margin-bottom: 20px;
+    animation: floating 2s infinite ease-in-out;
+}
+
+@keyframes floating {
+    0%,100% {
+        transform: translateY(0);
+    }
+    50% {
+        transform: translateY(-12px);
+    }
+}
+
+.modal h2 {
+    font-family: 'Great Vibes', cursive;
+    font-size: 55px;
+    color: #ffd58c;
+}
+
+.modal p {
+    margin: 20px auto;
+    line-height: 1.9;
+    color: #f8d9e1;
+}
+
+.close {
+    margin-top: 20px;
+}
+
+/* ================= FOOTER ================= */
+
+footer {
+    padding: 60px 20px;
+    text-align: center;
+    background: rgba(0,0,0,.25);
+}
+
+.footer-love {
+    font-family: 'Great Vibes', cursive;
+    font-size: 45px;
+    color: #ffb6cb;
+}
+
+footer p {
+    margin-top: 10px;
+    color: #dcaeba;
+}
+
+/* ================= MUSIC BUTTON ================= */
+
+.music {
+    position: fixed;
+    right: 20px;
+    bottom: 20px;
+    width: 55px;
+    height: 55px;
+    border-radius: 50%;
+    border: none;
+    background: linear-gradient(135deg,#ff4f91,#ffae70);
+    color: white;
+    font-size: 22px;
+    cursor: pointer;
+    z-index: 500;
+    box-shadow: 0 0 25px rgba(255,80,150,.5);
+}
+
+/* MOBILE */
+
+@media(max-width:600px) {
+
+    .names {
+        font-size: 70px;
+    }
+
+    .section-title {
+        font-size: 48px;
+    }
+
+    .date {
+        font-size: 18px;
+    }
+
+    .person {
+        min-width: 100%;
+    }
+
+    .time-box {
+        width: 75px;
+    }
+
+    .time-box span {
+        font-size: 25px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<!-- ================= HERO ================= -->
+
+<section class="hero">
+
+    <div class="hero-content">
+
+        <div class="small-title">
+            Together with their families
+        </div>
+
+        <div class="names">
+            Jyoti
+            <div class="and">&</div>
+            Ramesh
+        </div>
+
+        <div class="date">
+            16 • 11 • 2026
+        </div>
+
+        <p class="subtitle">
+            Two hearts ❤️ One beautiful journey 💍
+        </p>
+
+        <div class="buttons">
+
+            <button class="btn"
+            onclick="openSurprise('bride')">
+                👰 Bride Surprise
+            </button>
+
+            <button class="btn btn-gold"
+            onclick="openSurprise('groom')">
+                🤵 Groom Surprise
+            </button>
+
+            <a href="#story" class="btn">
+                💕 Our Story
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= COUPLE ================= -->
+
+<section class="section" id="story">
+
+    <div class="section-title">
+        Two Souls, One Heart
+    </div>
+
+    <p class="section-subtitle">
+        Some stories are written in books.
+        The most beautiful ones are written in the hearts of two people
+        who find each other and decide to walk together forever.
+    </p>
+
+    <div class="couple">
+
+        <div class="person">
+
+            <div class="person-icon">👰</div>
+
+            <h2>Jyoti</h2>
+
+            <p>
+                A beautiful soul with a smile that lights up every room.
+                Her kindness, grace and warmth make every moment brighter.
+            </p>
+
+        </div>
+
+        <div class="love">
+            ❤️
+        </div>
+
+        <div class="person">
+
+            <div class="person-icon">🤵</div>
+
+            <h2>Ramesh</h2>
+
+            <p>
+                A wonderful heart with a smile full of dreams.
+                His love, strength and laughter make every journey special.
+            </p>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= COUNTDOWN ================= -->
+
+<section class="section">
+
+    <div class="section-title">
+        The Big Day
+    </div>
+
+    <p class="section-subtitle">
+        Counting every heartbeat until the day Jyoti & Ramesh
+        begin their forever together.
+    </p>
+
+    <div class="countdown">
+
+        <div class="time-box">
+            <span id="days">0</span>
+            <small>Days</small>
+        </div>
+
+        <div class="time-box">
+            <span id="hours">0</span>
+            <small>Hours</small>
+        </div>
+
+        <div class="time-box">
+            <span id="minutes">0</span>
+            <small>Minutes</small>
+        </div>
+
+        <div class="time-box">
+            <span id="seconds">0</span>
+            <small>Seconds</small>
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- ================= LOVE MESSAGE ================= -->
+
+<section class="section">
+
+    <div class="love">💖</div>
+
+    <div class="section-title">
+        Forever Starts Here
+    </div>
+
+    <p class="section-subtitle">
+        May your love grow deeper with every passing day,
+        your laughter become louder,
+        and your memories become more beautiful.
+        Here's to a lifetime of love, happiness and togetherness.
+    </p>
+
+</section>
+
+
+<!-- ================= FOOTER ================= -->
+
+<footer>
+
+    <div class="footer-love">
+        Jyoti ❤️ Ramesh
+    </div>
+
+    <p>
+        Forever & Always • 16 November 2026
+    </p>
+
+    <p>
+        Made with ❤️ for a beautiful beginning
+    </p>
+
+</footer>
+
+
+<!-- ================= SURPRISE MODAL ================= -->
+
+<div class="modal" id="surpriseModal">
+
+    <div class="modal-box">
+
+        <div class="modal-emoji" id="modalEmoji">
+            👰
+        </div>
+
+        <h2 id="modalTitle">
+            Beautiful Bride
+        </h2>
+
+        <p id="modalText">
+            A beautiful bride is not only the one wearing
+            the most gorgeous dress — she is the one whose
+            smile makes the whole world feel beautiful.
+            <br><br>
+            ✨ Jyoti, you are the sparkle in this beautiful story. ✨
+        </p>
+
+        <button class="btn close"
+        onclick="closeSurprise()">
+            💕 Close Surprise
+        </button>
+
+    </div>
+
+</div>
+
+
+<!-- ================= MUSIC ================= -->
+
+<button class="music" onclick="toggleMusic()" id="musicBtn">
+    🎵
+</button>
+
+<audio id="weddingMusic" loop>
+    <!-- Replace this with your own MP3 -->
+    <source src="wedding-song.mp3" type="audio/mpeg">
+</audio>
+
+
+<script>
+
+/* ================= FALLING PETALS ================= */
+
+const symbols = ["🌸","🌹","💖","✨","💕","🌺"];
+
+function createPetal() {
+
+    const petal = document.createElement("div");
+
+    petal.className = "petal";
+
+    petal.innerHTML =
+        symbols[Math.floor(Math.random() * symbols.length)];
+
+    petal.style.left =
+        Math.random() * 100 + "vw";
+
+    petal.style.animationDuration =
+        (5 + Math.random() * 7) + "s";
+
+    petal.style.fontSize =
+        (12 + Math.random() * 18) + "px";
+
+    document.body.appendChild(petal);
+
+    setTimeout(() => {
+        petal.remove();
+    }, 13000);
+}
+
+setInterval(createPetal, 350);
+
+
+/* ================= COUNTDOWN ================= */
+
+const weddingDate =
+    new Date("November 16, 2026 00:00:00").getTime();
+
+function updateCountdown() {
+
+    const now = new Date().getTime();
+
+    const distance = weddingDate - now;
+
+    if (distance <= 0) {
+
+        document.getElementById("days").innerText = "💍";
+        document.getElementById("hours").innerText = "❤️";
+        document.getElementById("minutes").innerText = "🎉";
+        document.getElementById("seconds").innerText = "🥰";
+
+        return;
+    }
+
+    const days =
+        Math.floor(distance / (1000 * 60 * 60 * 24));
+
+    const hours =
+        Math.floor(
+            (distance % (1000 * 60 * 60 * 24))
+            / (1000 * 60 * 60)
+        );
+
+    const minutes =
+        Math.floor(
+            (distance % (1000 * 60 * 60))
+            / (1000 * 60)
+        );
+
+    const seconds =
+        Math.floor(
+            (distance % (1000 * 60))
+            / 1000
+        );
+
+    document.getElementById("days").innerText = days;
+    document.getElementById("hours").innerText = hours;
+    document.getElementById("minutes").innerText = minutes;
+    document.getElementById("seconds").innerText = seconds;
+}
+
+setInterval(updateCountdown, 1000);
+
+updateCountdown();
+
+
+/* ================= SURPRISES ================= */
+
+function openSurprise(type) {
+
+    const modal =
+        document.getElementById("surpriseModal");
+
+    const emoji =
+        document.getElementById("modalEmoji");
+
+    const title =
+        document.getElementById("modalTitle");
+
+    const text =
+        document.getElementById("modalText");
+
+    if (type === "bride") {
+
+        emoji.innerHTML = "👰🌸";
+
+        title.innerHTML =
+            "Beautiful Bride — Jyoti";
+
+        text.innerHTML =
+            `A beautiful bride is not only the one
+            wearing the most gorgeous dress —
+            she is the one whose smile makes
+            the whole world feel beautiful.
+            <br><br>
+            ✨ Jyoti, you are the sparkle
+            in this beautiful love story. ✨
+            <br><br>
+            May your wedding day be as magical
+            as your beautiful heart. ❤️`;
+
+    } else {
+
+        emoji.innerHTML = "🤵✨";
+
+        title.innerHTML =
+            "Handsome Groom — Ramesh";
+
+        text.innerHTML =
+            `A handsome groom is more than a
+            perfect suit and charming smile —
+            he is the man who promises to stand
+            beside his love through every season.
+            <br><br>
+            ✨ Ramesh, you are the strength,
+            laughter and happiness in this story. ✨
+            <br><br>
+            May your journey together be filled
+            with endless love and adventures. ❤️`;
+    }
+
+    modal.classList.add("show");
+
+    createCelebration();
+}
+
+
+function closeSurprise() {
+
+    document
+        .getElementById("surpriseModal")
+        .classList.remove("show");
+}
+
+
+/* ================= CELEBRATION ================= */
+
+function createCelebration() {
+
+    for (let i = 0; i < 30; i++) {
+
+        setTimeout(() => {
+
+            const heart =
+                document.createElement("div");
+
+            heart.innerHTML =
+                ["❤️","💖","💕","✨","🌸"]
+                [Math.floor(Math.random()*5)];
+
+            heart.style.position = "fixed";
+            heart.style.left =
+                Math.random() * 100 + "vw";
+
+            heart.style.top =
+                "100vh";
+
+            heart.style.fontSize =
+                (15 + Math.random()*30) + "px";
+
+            heart.style.zIndex = "2000";
+
+            heart.style.transition =
+                "transform 3s ease, opacity 3s ease";
+
+            document.body.appendChild(heart);
+
+            setTimeout(() => {
+
+                heart.style.transform =
+                    `translateY(-110vh)
+                     rotate(${Math.random()*720}deg)`;
+
+                heart.style.opacity = "0";
+
+            }, 50);
+
+            setTimeout(() => {
+                heart.remove();
+            }, 3200);
+
+        }, i * 80);
+    }
+}
+
+
+/* ================= MUSIC ================= */
+
+let playing = false;
+
+function toggleMusic() {
+
+    const music =
+        document.getElementById("weddingMusic");
+
+    const button =
+        document.getElementById("musicBtn");
+
+    if (!playing) {
+
+        music.play()
+        .then(() => {
+
+            playing = true;
+            button.innerHTML = "⏸️";
+
+        })
+        .catch(() => {
+
+            alert(
+                "Please add your wedding-song.mp3 file beside index.html."
+            );
+
+        });
+
+    } else {
+
+        music.pause();
+
+        playing = false;
+
+        button.innerHTML = "🎵";
+    }
+}
+
+
+/* ================= CLOSE MODAL ================= */
+
+document
+    .getElementById("surpriseModal")
+    .addEventListener("click", function(e) {
+
+        if (e.target === this) {
+            closeSurprise();
+        }
+
+    });
+
+</script>
+
+</body>
+</html>
